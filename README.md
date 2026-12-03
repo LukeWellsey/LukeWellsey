@@ -1,9 +1,9 @@
 <h1 align="center">Hi👋, I'm Luke</h1>
 
-I'm a student at Brigham Young University-Idaho interested in Salesforce Development, Software Engineering, and taking apart and learning about anything else I can tinker with. I am employed at SafeStreets USA, working as a Salesforce Administrator with a great team. 
+I'm a student at Brigham Young University-Idaho interested in Salesforce Development, Software Engineering, and taking apart and learning about anything else I can tinker with. I am employed at SafeStreets USA, working as a Salesforce Developer with a great team. 
 
 ## About Me
-* I'm currently learning C#
+* I'm currently learning Typescript
 * I'm currently working on a personal portfolio website (view the site plan [here](https://lukewellsey.github.io/portfolio/site-plan.html))
 
 ## Skills and Technologies
